@@ -1,0 +1,33 @@
+# Zeyad's Practical Python
+
+My work through the **Practical Python Programming** course by David Beazley.
+Course: https://github.com/dabeaz-course/practical-python
+Notes: https://dabeaz-course.github.io/practical-python/Notes/Contents.html
+
+I'm using this repo to build my Python skills beyond A-level Computer Science,
+studying about 2.5 hours a week. Each folder holds my own solutions to the exercises.
+
+## Progress
+
+- [ ] Section 1: Introduction to Python
+- [ ] Section 2: Working with Data
+- [ ] Section 3: Program Organization
+- [ ] Section 4: Classes and Objects
+- [ ] Section 5: Inner Workings of Python Objects
+- [ ] Section 6: Generators
+- [ ] Section 7: Advanced Topics
+- [ ] Section 8: Testing and Debugging
+- [ ] Section 9: Packages
+
+## Folder layout
+
+- `section1/`, `section2/`, and so on, with one `.py` file per exercise
+
+## How to run
+
+    python filename.py
+
+## Notes
+
+- Python version: 3.13
+- All code here is my own work. I only check the course solutions after I've tried the exercise myself.
